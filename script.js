@@ -39,7 +39,7 @@ const RESTAURANT_CONFIG = {
   menuMeta: {
     entrees: { label: 'Entrées', count: '4\u00a0spécialités' },
     plats: { label: 'Plats du jour', count: '11\u00a0spécialités' },
-    boissons: { label: 'Boissons', count: 'Sodas & thé offert' }
+    boissons: { label: 'Boissons', count: 'Thé offert' }
   },
   gallery: [
     { src: 'images/galerie-01.webp?v=opt', alt: 'Intérieur de Casa Tunisia', caption: '' },
