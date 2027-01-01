@@ -43,25 +43,40 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Restaurant",
-    "@id": "https://casa-tunisia-roubaix.vercel.app/#restaurant",
-    "name": "Casa Tunisia",
-    "url": "https://casa-tunisia-roubaix.vercel.app/",
-    "image": "https://casa-tunisia-roubaix.vercel.app/images/casa-tunisia-roubaix.webp",
-    "description": "Restaurant tunisien à Roubaix proposant une cuisine tunisienne généreuse : couscous tunisien, brick au thon, mloukhia, riz djerbien et spécialités tunisiennes.",
-    "servesCuisine": "Tunisienne",
-    "telephone": "+33956992632",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "78 Rue de l’Épeule",
-      "addressLocality": "Roubaix",
-      "postalCode": "59100",
-      "addressCountry": "FR"
-    },
-    "hasMap": "https://www.google.com/maps?cid=1814220232580762960",
-    "sameAs": [
-      "https://www.instagram.com/casa_tunisia/",
-      "https://www.facebook.com/p/CASA-tunisia-61588627497076/"
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://casa-tunisia-roubaix.vercel.app/#website",
+        "url": "https://casa-tunisia-roubaix.vercel.app/",
+        "name": "Casa Tunisia",
+        "alternateName": "Casa Tunisia Roubaix",
+        "inLanguage": "fr-FR",
+        "publisher": {
+          "@id": "https://casa-tunisia-roubaix.vercel.app/#restaurant"
+        }
+      },
+      {
+        "@type": "Restaurant",
+        "@id": "https://casa-tunisia-roubaix.vercel.app/#restaurant",
+        "name": "Casa Tunisia",
+        "url": "https://casa-tunisia-roubaix.vercel.app/",
+        "image": "https://casa-tunisia-roubaix.vercel.app/images/casa-tunisia-roubaix.webp",
+        "description": "Restaurant tunisien à Roubaix proposant une cuisine tunisienne généreuse : couscous tunisien, brick au thon, mloukhia, riz djerbien et spécialités tunisiennes.",
+        "servesCuisine": "Tunisienne",
+        "telephone": "+33956992632",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "78 Rue de l’Épeule",
+          "addressLocality": "Roubaix",
+          "postalCode": "59100",
+          "addressCountry": "FR"
+        },
+        "hasMap": "https://www.google.com/maps?cid=1814220232580762960",
+        "sameAs": [
+          "https://www.instagram.com/casa_tunisia/",
+          "https://www.facebook.com/p/CASA-tunisia-61588627497076/"
+        ]
+      }
     ]
   }
   </script>
